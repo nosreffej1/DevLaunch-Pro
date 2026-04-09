@@ -8,6 +8,12 @@
       name="description"
       content="DevLaunch Pro é um programa completo para desenvolvedores que querem criar e lançar produtos digitais modernos: landing pages, MVPs e automações que vendem."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
 
@@ -16,11 +22,8 @@
     <header class="header">
       <div class="container header-inner">
         <a href="#topo" class="brand">
-          <div class="brand-mark">DL</div>
-          <div class="brand-text">
-            <span class="brand-title">DevLaunch Pro</span>
-            <span class="brand-subtitle">by Jefferson Gabriel</span>
-          </div>
+          <span class="brand-name">DevLaunch</span>
+          <span class="brand-pro">Pro</span>
         </a>
 
         <button class="nav-toggle" aria-label="Abrir menu">
@@ -36,7 +39,7 @@
           <a href="#faq">FAQ</a>
         </nav>
 
-        <a href="#planos" class="btn btn-outline header-cta">Quero entrar</a>
+        <a href="#planos" class="btn btn-header">Quero entrar</a>
       </div>
     </header>
 
@@ -45,82 +48,120 @@
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-text" data-animate="fade-up">
-            <p class="hero-tag">Infoproduto para devs</p>
+            <div class="hero-tag">
+              <span class="hero-tag-dot"></span>
+              Turma aberta para devs
+            </div>
             <h1>
               Aprenda a criar e lançar
-              <span class="gradient-text">produtos digitais</span> completos,
-              mesmo começando sozinho.
+              <span class="highlight">produtos digitais</span> completos, mesmo
+              começando sozinho.
             </h1>
             <p class="hero-subtitle">
               O DevLaunch Pro é um programa prático para desenvolvedores que
-              querem sair do “freelinha solto” e criar produtos digitais
+              querem sair do "freelinha solto" e criar produtos digitais
               modernos: landing pages, MVPs, áreas de membros e automações
               enxutas que realmente vendem.
             </p>
 
             <div class="hero-actions">
               <a href="#planos" class="btn btn-primary">Garantir minha vaga</a>
-              <a href="#conteudo" class="btn btn-ghost"
+              <a href="#conteudo" class="btn btn-secondary"
                 >Ver o que vou aprender</a
               >
             </div>
 
-            <div class="hero-meta">
-              <span>• Focado em devs que querem lançar infoprodutos</span>
-              <span>• Conteúdo aplicável desde o primeiro módulo</span>
-              <span>• Aulas gravadas + materiais práticos</span>
-            </div>
-
-            <div class="hero-badges">
-              <span>Turma piloto exclusiva</span>
-              <span>Acesso por 1 ano</span>
-              <span>Suporte em comunidade</span>
+            <div class="hero-proof">
+              <div class="hero-proof-item">
+                <span class="proof-icon">&#10003;</span>
+                Focado em devs que querem lançar infoprodutos
+              </div>
+              <div class="hero-proof-item">
+                <span class="proof-icon">&#10003;</span>
+                Conteúdo aplicável desde o primeiro módulo
+              </div>
+              <div class="hero-proof-item">
+                <span class="proof-icon">&#10003;</span>
+                Aulas gravadas + materiais práticos
+              </div>
             </div>
           </div>
 
-          <div class="hero-visual" data-animate="fade-up" data-delay="120">
-            <div class="hero-orbit"></div>
-
-            <div class="hero-card">
-              <div class="hero-screen">
-                <div class="hero-label">Dashboard de lançamentos</div>
-                <div class="stat-row">
-                  <div class="stat">
-                    <span class="stat-label">Landing pages</span>
-                    <span class="stat-value">+12 publicadas</span>
-                  </div>
-                  <div class="stat">
-                    <span class="stat-label">Automação</span>
-                    <span class="stat-value">40% menos trabalho</span>
-                  </div>
-                </div>
-                <div class="chart-bar">
-                  <span style="width: 70%"></span>
-                </div>
-                <div class="chart-bar">
-                  <span style="width: 55%"></span>
-                </div>
-                <div class="chart-bar">
-                  <span style="width: 85%"></span>
-                </div>
+          <div class="hero-visual" data-animate="fade-up" data-delay="150">
+            <div class="hero-code-window">
+              <div class="code-header">
+                <span class="code-dot code-dot-red"></span>
+                <span class="code-dot code-dot-yellow"></span>
+                <span class="code-dot code-dot-green"></span>
+                <span class="code-filename">meu-produto.js</span>
               </div>
-
-              <div class="hero-details">
-                <span class="pill">Landing pages que convertem</span>
-                <span class="pill pill-outline">Automação enxuta</span>
-                <span class="pill pill-outline">Stack moderna</span>
+              <div class="code-body">
+                <div class="code-line">
+                  <span class="code-ln">1</span>
+                  <span class="code-keyword">const</span>
+                  <span class="code-var"> produto</span>
+                  <span class="code-op"> = </span>
+                  <span class="code-bracket">{</span>
+                </div>
+                <div class="code-line">
+                  <span class="code-ln">2</span>
+                  <span class="code-prop"> nome:</span>
+                  <span class="code-str"> "Meu primeiro infoproduto"</span
+                  ><span class="code-op">,</span>
+                </div>
+                <div class="code-line">
+                  <span class="code-ln">3</span>
+                  <span class="code-prop"> landing:</span>
+                  <span class="code-bool"> true</span
+                  ><span class="code-op">,</span>
+                </div>
+                <div class="code-line">
+                  <span class="code-ln">4</span>
+                  <span class="code-prop"> automacao:</span>
+                  <span class="code-bool"> true</span
+                  ><span class="code-op">,</span>
+                </div>
+                <div class="code-line">
+                  <span class="code-ln">5</span>
+                  <span class="code-prop"> vendendo:</span>
+                  <span class="code-bool"> true</span>
+                </div>
+                <div class="code-line">
+                  <span class="code-ln">6</span>
+                  <span class="code-bracket">}</span
+                  ><span class="code-op">;</span>
+                </div>
+                <div class="code-line code-line-empty">
+                  <span class="code-ln">7</span>
+                </div>
+                <div class="code-line">
+                  <span class="code-ln">8</span>
+                  <span class="code-keyword">export default</span>
+                  <span class="code-var"> produto</span
+                  ><span class="code-op">;</span>
+                </div>
               </div>
             </div>
-
-            <div class="hero-glow"></div>
+            <div class="hero-floating-badge badge-top">
+              12+ landing pages publicadas
+            </div>
+            <div class="hero-floating-badge badge-bottom">
+              Stack moderna e enxuta
+            </div>
           </div>
         </div>
 
         <div class="hero-strip">
           <div class="container hero-strip-inner">
-            <span>HTML • CSS • JavaScript • APIs • PHP / Yii2</span>
-            <span>Arquitetura simples para escalar produtos pequenos</span>
-            <span>Foco total em dev que quer vender projetos e produtos</span>
+            <span>HTML</span>
+            <span class="strip-sep">/</span>
+            <span>CSS</span>
+            <span class="strip-sep">/</span>
+            <span>JavaScript</span>
+            <span class="strip-sep">/</span>
+            <span>APIs</span>
+            <span class="strip-sep">/</span>
+            <span>PHP / Yii2</span>
           </div>
         </div>
       </section>
@@ -131,7 +172,7 @@
           <div class="section-header" data-animate="fade-up">
             <p class="section-tag">Sobre o DevLaunch Pro</p>
             <h2>Um atalho prático para devs tirarem suas ideias do papel.</h2>
-            <p class="section-subtitle">
+            <p class="section-desc">
               Nada de aulas genéricas sobre empreendedorismo. Aqui você vê na
               prática como sair da IDE até uma landing no ar, captando leads ou
               vendendo seu infoproduto — com uma stack que você já domina ou que
@@ -139,8 +180,9 @@
             </p>
           </div>
 
-          <div class="grid-3 about-grid">
-            <article class="card" data-animate="fade-up">
+          <div class="about-grid">
+            <article class="about-card" data-animate="fade-up">
+              <div class="about-icon">&#9670;</div>
               <h3>Do zero ao primeiro produto</h3>
               <p>
                 Você aprende a escolher uma ideia viável, criar uma proposta
@@ -149,7 +191,8 @@
               </p>
             </article>
 
-            <article class="card" data-animate="fade-up" data-delay="80">
+            <article class="about-card" data-animate="fade-up" data-delay="80">
+              <div class="about-icon">&#9672;</div>
               <h3>Dev first, marketing depois</h3>
               <p>
                 Explicamos conceitos de copy e lançamento com linguagem de
@@ -157,7 +200,12 @@
               </p>
             </article>
 
-            <article class="card" data-animate="fade-up" data-delay="140">
+            <article
+              class="about-card"
+              data-animate="fade-up"
+              data-delay="140"
+            >
+              <div class="about-icon">&#9654;</div>
               <h3>Projetos reais de portfólio</h3>
               <p>
                 Ao final do programa, você terá pelo menos dois projetos
@@ -178,31 +226,39 @@
 
           <div class="modules-grid">
             <article class="module-card" data-animate="fade-up">
-              <span class="module-tag">Módulo 1</span>
-              <h3>Fundamentos de produto digital para devs</h3>
-              <p>
-                Como pensar um produto digital enxuto, definir público, proposta
-                única e transformar isso em requisitos técnicos.
-              </p>
-              <ul>
-                <li>Escolha do nicho e tipo de produto</li>
-                <li>Proposta de valor clara em 1 frase</li>
-                <li>Estrutura base de uma landing eficiente</li>
-              </ul>
+              <div class="module-number">01</div>
+              <div class="module-content">
+                <h3>Fundamentos de produto digital para devs</h3>
+                <p>
+                  Como pensar um produto digital enxuto, definir público,
+                  proposta única e transformar isso em requisitos técnicos.
+                </p>
+                <ul>
+                  <li>Escolha do nicho e tipo de produto</li>
+                  <li>Proposta de valor clara em 1 frase</li>
+                  <li>Estrutura base de uma landing eficiente</li>
+                </ul>
+              </div>
             </article>
 
-            <article class="module-card" data-animate="fade-up" data-delay="60">
-              <span class="module-tag">Módulo 2</span>
-              <h3>Landing pages modernas na prática</h3>
-              <p>
-                Construção de uma landing responsiva com visual profissional,
-                animações leves e componentes reutilizáveis.
-              </p>
-              <ul>
-                <li>Design escuro com destaque em gradiente</li>
-                <li>Hero, seções de prova social e CTA</li>
-                <li>Boas práticas de responsividade</li>
-              </ul>
+            <article
+              class="module-card"
+              data-animate="fade-up"
+              data-delay="60"
+            >
+              <div class="module-number">02</div>
+              <div class="module-content">
+                <h3>Landing pages modernas na prática</h3>
+                <p>
+                  Construção de uma landing responsiva com visual profissional,
+                  animações leves e componentes reutilizáveis.
+                </p>
+                <ul>
+                  <li>Design com destaque em gradiente</li>
+                  <li>Hero, seções de prova social e CTA</li>
+                  <li>Boas práticas de responsividade</li>
+                </ul>
+              </div>
             </article>
 
             <article
@@ -210,17 +266,19 @@
               data-animate="fade-up"
               data-delay="120"
             >
-              <span class="module-tag">Módulo 3</span>
-              <h3>Automação leve e captura de leads</h3>
-              <p>
-                Conectando sua landing com ferramentas de e-mail, planilhas e
-                automações simples com APIs.
-              </p>
-              <ul>
-                <li>Formulários com validação</li>
-                <li>Envio de dados para APIs / Webhooks</li>
-                <li>Automatizando respostas iniciais</li>
-              </ul>
+              <div class="module-number">03</div>
+              <div class="module-content">
+                <h3>Automação leve e captura de leads</h3>
+                <p>
+                  Conectando sua landing com ferramentas de e-mail, planilhas e
+                  automações simples com APIs.
+                </p>
+                <ul>
+                  <li>Formulários com validação</li>
+                  <li>Envio de dados para APIs / Webhooks</li>
+                  <li>Automatizando respostas iniciais</li>
+                </ul>
+              </div>
             </article>
 
             <article
@@ -228,17 +286,19 @@
               data-animate="fade-up"
               data-delay="180"
             >
-              <span class="module-tag">Módulo 4</span>
-              <h3>Do MVP ao portfólio que fecha clientes</h3>
-              <p>
-                Como documentar, publicar e apresentar seu produto ou landing
-                para atrair freelas e oportunidades.
-              </p>
-              <ul>
-                <li>Checklist de publicação</li>
-                <li>Como escrever a página do projeto</li>
-                <li>Estratégias simples de aquisição</li>
-              </ul>
+              <div class="module-number">04</div>
+              <div class="module-content">
+                <h3>Do MVP ao portfólio que fecha clientes</h3>
+                <p>
+                  Como documentar, publicar e apresentar seu produto ou landing
+                  para atrair freelas e oportunidades.
+                </p>
+                <ul>
+                  <li>Checklist de publicação</li>
+                  <li>Como escrever a página do projeto</li>
+                  <li>Estratégias simples de aquisição</li>
+                </ul>
+              </div>
             </article>
           </div>
         </div>
@@ -252,27 +312,48 @@
             <h2>Veja se o DevLaunch Pro faz sentido para você.</h2>
           </div>
 
-          <div class="grid-2 audience-grid">
-            <article class="card audience-card" data-animate="fade-up">
+          <div class="audience-grid">
+            <article class="audience-card audience-yes" data-animate="fade-up">
               <h3>É para você se...</h3>
               <ul>
-                <li>Você já programa ou está estudando para isso.</li>
-                <li>Quer ter projetos próprios além do trabalho CLT.</li>
-                <li>Gosta da ideia de lançar produtos pequenos e rápidos.</li>
-                <li>Quer um portfólio que mostre resultado, não só código.</li>
+                <li>
+                  <span class="check">&#10003;</span> Você já programa ou está
+                  estudando para isso.
+                </li>
+                <li>
+                  <span class="check">&#10003;</span> Quer ter projetos próprios
+                  além do trabalho CLT.
+                </li>
+                <li>
+                  <span class="check">&#10003;</span> Gosta da ideia de lançar
+                  produtos pequenos e rápidos.
+                </li>
+                <li>
+                  <span class="check">&#10003;</span> Quer um portfólio que
+                  mostre resultado, não só código.
+                </li>
               </ul>
             </article>
 
             <article
-              class="card audience-card alt"
+              class="audience-card audience-no"
               data-animate="fade-up"
               data-delay="80"
             >
               <h3>Não é para você se...</h3>
               <ul>
-                <li>Você quer ficar só na teoria e não gosta de praticar.</li>
-                <li>Procura um curso de marketing puro, sem código.</li>
-                <li>Não pretende colocar nada em produção no curto prazo.</li>
+                <li>
+                  <span class="xmark">&#10005;</span> Você quer ficar só na
+                  teoria e não gosta de praticar.
+                </li>
+                <li>
+                  <span class="xmark">&#10005;</span> Procura um curso de
+                  marketing puro, sem código.
+                </li>
+                <li>
+                  <span class="xmark">&#10005;</span> Não pretende colocar nada
+                  em produção no curto prazo.
+                </li>
               </ul>
             </article>
           </div>
@@ -287,8 +368,9 @@
             <h2>O que você recebe além das aulas principais.</h2>
           </div>
 
-          <div class="grid-3 bonus-grid">
-            <article class="card bonus-card" data-animate="fade-up">
+          <div class="bonus-grid">
+            <article class="bonus-card" data-animate="fade-up">
+              <div class="bonus-icon">&lt;/&gt;</div>
               <h3>Template de landing em HTML/CSS</h3>
               <p>
                 Um template base com estrutura profissional para você adaptar a
@@ -297,10 +379,11 @@
             </article>
 
             <article
-              class="card bonus-card"
+              class="bonus-card"
               data-animate="fade-up"
               data-delay="80"
             >
+              <div class="bonus-icon">Aa</div>
               <h3>Mini-guia de copy para devs</h3>
               <p>
                 Um guia direto ao ponto para escrever textos de venda sem
@@ -309,10 +392,11 @@
             </article>
 
             <article
-              class="card bonus-card"
+              class="bonus-card"
               data-animate="fade-up"
               data-delay="140"
             >
+              <div class="bonus-icon">&#10003;</div>
               <h3>Checklist de publicação</h3>
               <p>
                 Passo a passo para garantir que sua landing esteja otimizada,
@@ -331,102 +415,142 @@
             <h2>O que outros devs dizem sobre o método.</h2>
           </div>
 
-          <div class="grid-3 testimonial-grid">
-            <article class="card testimonial-card" data-animate="fade-up">
+          <div class="testimonial-grid">
+            <article class="testimonial-card" data-animate="fade-up">
+              <div class="testimonial-quote">"</div>
               <p class="testimonial-text">
-                “Eu nunca tinha lançado nada meu. Depois do DevLaunch Pro, subi
+                Eu nunca tinha lançado nada meu. Depois do DevLaunch Pro, subi
                 minha primeira landing em uma semana e já fechei dois freelas
-                usando ela como exemplo.”
+                usando ela como exemplo.
               </p>
-              <p class="testimonial-author">Ana Souza</p>
-              <p class="testimonial-role">Dev Front-end</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-avatar">AS</div>
+                <div>
+                  <p class="testimonial-author">Ana Souza</p>
+                  <p class="testimonial-role">Dev Front-end</p>
+                </div>
+              </div>
             </article>
 
             <article
-              class="card testimonial-card"
+              class="testimonial-card"
               data-animate="fade-up"
               data-delay="80"
             >
+              <div class="testimonial-quote">"</div>
               <p class="testimonial-text">
-                “O que mais curti foi ver a parte técnica conectada ao negócio.
+                O que mais curti foi ver a parte técnica conectada ao negócio.
                 Agora eu enxergo meus projetos como produtos, não só como
-                repositórios no GitHub.”
+                repositórios no GitHub.
               </p>
-              <p class="testimonial-author">Bruno Lima</p>
-              <p class="testimonial-role">Desenvolvedor Fullstack</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-avatar">BL</div>
+                <div>
+                  <p class="testimonial-author">Bruno Lima</p>
+                  <p class="testimonial-role">Desenvolvedor Fullstack</p>
+                </div>
+              </div>
             </article>
 
             <article
-              class="card testimonial-card"
+              class="testimonial-card"
               data-animate="fade-up"
               data-delay="140"
             >
+              <div class="testimonial-quote">"</div>
               <p class="testimonial-text">
-                “Usei a estrutura do curso para ajudar uma amiga a lançar o
-                curso dela. Além de aprender, ainda consegui monetizar rápido.”
+                Usei a estrutura do curso para ajudar uma amiga a lançar o curso
+                dela. Além de aprender, ainda consegui monetizar rápido.
               </p>
-              <p class="testimonial-author">Mariana Costa</p>
-              <p class="testimonial-role">Dev & Freelancer</p>
+              <div class="testimonial-footer">
+                <div class="testimonial-avatar">MC</div>
+                <div>
+                  <p class="testimonial-author">Mariana Costa</p>
+                  <p class="testimonial-role">Dev & Freelancer</p>
+                </div>
+              </div>
             </article>
           </div>
         </div>
       </section>
 
       <!-- PLANOS / PREÇO -->
-      <section id="planos" class="section pricing-section section-alt">
+      <section id="planos" class="section section-alt">
         <div class="container">
           <div class="section-header" data-animate="fade-up">
             <p class="section-tag">Planos</p>
             <h2>Entre para a próxima turma do DevLaunch Pro.</h2>
-            <p class="section-subtitle">
+            <p class="section-desc">
               Acesso por 12 meses a todas as aulas, atualizações e materiais
               bônus. Pagamento seguro e 7 dias de garantia.
             </p>
           </div>
 
-          <div class="grid-2 pricing-grid">
-            <article class="card pricing-card" data-animate="fade-up">
-              <h3>Dev Solo</h3>
-              <p class="pricing-highlight">
-                Para quem quer aplicar o método no próprio ritmo.
-              </p>
-              <div class="price">
-                <span class="price-main">R$ 297</span>
-                <span class="price-note">ou 6x de R$ 54,90</span>
+          <div class="pricing-grid">
+            <article class="pricing-card" data-animate="fade-up">
+              <div class="pricing-header">
+                <h3>Dev Solo</h3>
+                <p class="pricing-desc">
+                  Para quem quer aplicar o método no próprio ritmo.
+                </p>
               </div>
-              <ul class="pricing-list">
-                <li>Acesso às aulas gravadas</li>
-                <li>Materiais de apoio e templates</li>
-                <li>Acesso por 12 meses</li>
+              <div class="pricing-price">
+                <span class="price-currency">R$</span>
+                <span class="price-value">297</span>
+                <span class="price-period">ou 6x de R$ 54,90</span>
+              </div>
+              <ul class="pricing-features">
+                <li>
+                  <span class="check">&#10003;</span> Acesso às aulas gravadas
+                </li>
+                <li>
+                  <span class="check">&#10003;</span> Materiais de apoio e
+                  templates
+                </li>
+                <li>
+                  <span class="check">&#10003;</span> Acesso por 12 meses
+                </li>
               </ul>
-              <a href="#contato" class="btn btn-primary full-width">
+              <a href="#contato" class="btn btn-secondary full-width">
                 Entrar como Dev Solo
               </a>
-              <span class="pricing-garantie">7 dias de garantia</span>
+              <span class="pricing-note">7 dias de garantia</span>
             </article>
 
             <article
-              class="card pricing-card destaque"
+              class="pricing-card pricing-featured"
               data-animate="fade-up"
               data-delay="80"
             >
-              <h3>Dev Pro</h3>
-              <p class="pricing-highlight">
-                Para quem quer apoio mais próximo e feedback nos projetos.
-              </p>
-              <div class="price">
-                <span class="price-main">R$ 497</span>
-                <span class="price-note">ou 10x de R$ 54,90</span>
+              <div class="pricing-badge">Mais escolhido</div>
+              <div class="pricing-header">
+                <h3>Dev Pro</h3>
+                <p class="pricing-desc">
+                  Para quem quer apoio mais próximo e feedback nos projetos.
+                </p>
               </div>
-              <ul class="pricing-list">
-                <li>Tudo do plano Dev Solo</li>
-                <li>Encontros em grupo para tirar dúvidas</li>
-                <li>Feedback em um projeto de landing</li>
+              <div class="pricing-price">
+                <span class="price-currency">R$</span>
+                <span class="price-value">497</span>
+                <span class="price-period">ou 10x de R$ 54,90</span>
+              </div>
+              <ul class="pricing-features">
+                <li>
+                  <span class="check">&#10003;</span> Tudo do plano Dev Solo
+                </li>
+                <li>
+                  <span class="check">&#10003;</span> Encontros em grupo para
+                  tirar dúvidas
+                </li>
+                <li>
+                  <span class="check">&#10003;</span> Feedback em um projeto de
+                  landing
+                </li>
               </ul>
-              <a href="#contato" class="btn btn-outline full-width">
+              <a href="#contato" class="btn btn-primary full-width">
                 Entrar como Dev Pro
               </a>
-              <span class="pricing-garantie">Vagas limitadas</span>
+              <span class="pricing-note">Vagas limitadas</span>
             </article>
           </div>
         </div>
@@ -448,9 +572,9 @@
               </div>
               <div class="faq-answer">
                 <p>
-                  O ideal é que você já tenha uma base em HTML, CSS e
-                  JavaScript. Mas não precisa ser avançado — o foco está em
-                  aplicar o que você sabe em produtos reais.
+                  O ideal é que você já tenha uma base em HTML, CSS e JavaScript.
+                  Mas não precisa ser avançado — o foco está em aplicar o que
+                  você sabe em produtos reais.
                 </p>
               </div>
             </button>
@@ -499,31 +623,30 @@
       </section>
 
       <!-- CTA FINAL / CONTATO -->
-      <section id="contato" class="section cta-section final-cta">
-        <div class="container cta-inner">
-          <div>
+      <section id="contato" class="section cta-final">
+        <div class="container">
+          <div class="cta-inner">
             <h2>Pronto para lançar seus próprios produtos digitais?</h2>
             <p>
               Envie uma mensagem para saber quando abre a próxima turma ou para
               fechar uma vaga antecipada.
             </p>
-          </div>
-
-          <div class="cta-actions">
-            <a
-              href="mailto:contato@devlaunchpro.com"
-              class="btn btn-primary full-width"
-            >
-              Falar por e-mail
-            </a>
-            <a
-              href="https://wa.me/5561996885766?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20DevLaunch%20Pro."
-              class="btn btn-outline full-width"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Chamar no WhatsApp
-            </a>
+            <div class="cta-actions">
+              <a
+                href="mailto:contato@devlaunchpro.com"
+                class="btn btn-primary"
+              >
+                Falar por e-mail
+              </a>
+              <a
+                href="https://wa.me/5561996885766?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20DevLaunch%20Pro."
+                class="btn btn-secondary"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Chamar no WhatsApp
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -531,13 +654,13 @@
 
     <footer class="footer">
       <div class="container footer-inner">
-        <span
-          >© <span id="year"></span> DevLaunch Pro. Todos os direitos
+        <div class="footer-brand">
+          <span class="brand-name">DevLaunch</span><span class="brand-pro">Pro</span>
+          <span class="footer-by">by Jefferson Gabriel</span>
+        </div>
+        <span class="footer-copy"
+          >&copy; <span id="year"></span> DevLaunch Pro. Todos os direitos
           reservados.</span
-        >
-        <span class="footer-meta"
-          >Programa para desenvolvedores que querem lançar produtos
-          digitais.</span
         >
       </div>
     </footer>
