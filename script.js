@@ -13,6 +13,12 @@ if (navToggle && nav) {
   nav.querySelectorAll("a").forEach((link) =>
     link.addEventListener("click", () => nav.classList.remove("is-open"))
   );
+
+  document.addEventListener("click", (e) => {
+    if (!nav.contains(e.target) && !navToggle.contains(e.target)) {
+      nav.classList.remove("is-open");
+    }
+  });
 }
 
 // animação ao rolar
@@ -32,7 +38,7 @@ if ("IntersectionObserver" in window) {
         }
       });
     },
-    { threshold: 0.2 }
+    { threshold: 0.15 }
   );
 
   animated.forEach((el) => observer.observe(el));
@@ -61,7 +67,7 @@ faqItems.forEach((item) => {
     if (!isOpen) {
       item.classList.add("open");
       answer.style.maxHeight = answer.scrollHeight + "px";
-      icon.textContent = "−";
+      icon.textContent = "+";
     }
   });
 });
